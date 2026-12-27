@@ -1,0 +1,31 @@
+# SQLite database files
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite-journal
+
+# macOS
+.DS_Store
+
+# Node modules (if applicable)
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# Test coverage reports
+coverage/
+
+# Git worktrees
+.worktrees/
+.dmux/
+
+# Local tooling / editor / scratch (not shared)
+.claude/
+.dmux-hooks/
+.serena/
+nimbalyst-local/
+
+# Backup files
+*.bak

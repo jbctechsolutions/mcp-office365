@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "office365": {
+      "command": "npx",
+      "args": ["-y", "mcp-office365"],
+      "env": {
+        "OUTLOOK_MCP_CLIENT_ID": "your-azure-app-client-id",
+        "OUTLOOK_MCP_TENANT_ID": "common"
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "office365": {
+      "command": "npx",
+      "args": ["-y", "mcp-office365"]
+    }
+  }
+}
